@@ -1,28 +1,36 @@
 import { useState } from "react";
-import { searchProducts } from "./data/products";
 
 function App() {
   const [objective, setObjective] = useState("");
-  const [results, setResults] = useState([]);
+  const [plan, setPlan] = useState("");
+  const [loading, setLoading] = useState(false);
 
   async function buildPlan() {
-  const response = await fetch("http://localhost:5000/api/plan", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ objective }),
-  });
+    setLoading(true);
+    setPlan("");
 
-  const data = await response.json();
+    try {
+      const response = await fetch("http://localhost:5000/api/plan", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ objective }),
+      });
 
-  console.log("Backend response:", data);
-}
+      const data = await response.json();
+
+      if (!response.ok) throw new Error(data.error || "Request failed");
+
+      setPlan(data.plan);
+    } catch (error) {
+      setPlan("Something went wrong: " + error.message);
+    } finally {
+      setLoading(false);
+    }
+  }
 
   return (
     <div className="app">
       <h1>IntentCart</h1>
-
       <p>Tell us what you're trying to accomplish.</p>
 
       <textarea
@@ -31,18 +39,14 @@ function App() {
         placeholder="Example: I'm moving into a hostel with a budget of ₹6,000..."
       />
 
-      <button onClick={buildPlan}>Build My Plan</button>
+      <button onClick={buildPlan} disabled={loading || !objective.trim()}>
+        {loading ? "Building your plan..." : "Build My Plan"}
+      </button>
 
-      {results.length > 0 && (
+      {plan && (
         <div>
-          <h2>Possible matches</h2>
-
-          {results.map((product) => (
-            <div key={product.id}>
-              <h3>{product.name}</h3>
-              <p>₹{product.price}</p>
-            </div>
-          ))}
+          <h2>Your Shopping Plan</h2>
+          <pre style={{ whiteSpace: "pre-wrap" }}>{plan}</pre>
         </div>
       )}
     </div>
