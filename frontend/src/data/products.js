@@ -27,7 +27,7 @@ const products = [
     description: "Heavy-duty hardened steel padlock for hostel cupboards, lockers, and room doors",
     price: 199,
     stock: 50,
-    image: "http://localhost:5000/generated_images/product-3.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-3.jpg",
     tags: ["security", "hostel", "home", "lock", "safety", "cupboard"]
   },
   {
@@ -37,7 +37,7 @@ const products = [
     description: "Durable unbreakable 20L plastic bathroom bucket with matching washing mug",
     price: 299,
     stock: 40,
-    image: "http://localhost:5000/generated_images/product-4.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-4.jpg",
     tags: ["bathroom", "home", "hostel", "bucket", "hygiene", "washing"]
   },
   {
@@ -57,7 +57,7 @@ const products = [
     description: "4-socket spike surge protector extension board with master switch and 2m cable",
     price: 699,
     stock: 35,
-    image: "http://localhost:5000/generated_images/product-6.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-6.jpg",
     tags: ["electronics", "hostel", "power", "study", "cable", "socket", "extension"]
   },
   {
@@ -67,7 +67,7 @@ const products = [
     description: "Collapsible mesh laundry basket bag with reinforced handles for clothes storage",
     price: 299,
     stock: 30,
-    image: "http://localhost:5000/generated_images/product-7.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-7.jpg",
     tags: ["home", "hostel", "laundry", "storage", "clothes", "organizer"]
   },
   {
@@ -97,7 +97,7 @@ const products = [
     description: "Foldable fabric wardrobe storage box organizer with lid for clothes and books",
     price: 499,
     stock: 25,
-    image: "http://localhost:5000/generated_images/product-10.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-10.jpg",
     tags: ["hostel", "home", "storage", "organizer", "box", "closet"]
   },
 
@@ -109,7 +109,7 @@ const products = [
     description: "Full HD 1080p 144Hz 1ms IPS gaming display with ultra-thin bezels and FreeSync",
     price: 12499,
     stock: 12,
-    image: "http://localhost:5000/generated_images/product-11.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-11.jpg",
     tags: ["gaming", "monitor", "display", "screen", "electronics", "setup", "pc"]
   },
   {
@@ -119,7 +119,7 @@ const products = [
     description: "High-back racing style ergonomic chair with memory foam lumbar cushion and 4D armrests",
     price: 7999,
     stock: 8,
-    image: "http://localhost:5000/generated_images/product-12.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-12.jpg",
     tags: ["gaming", "chair", "furniture", "comfort", "setup", "ergonomic"]
   },
   {
@@ -129,7 +129,7 @@ const products = [
     description: "Tactile blue switch mechanical keyboard with per-key RGB backlighting and wrist rest",
     price: 2999,
     stock: 20,
-    image: "http://localhost:5000/generated_images/product-13.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-13.jpg",
     tags: ["gaming", "keyboard", "rgb", "mechanical", "pc", "accessories"]
   },
   {
@@ -159,7 +159,7 @@ const products = [
     description: "900x400mm XXL extended waterproof non-slip rubber base desk mat with stitched edges",
     price: 499,
     stock: 40,
-    image: "http://localhost:5000/generated_images/product-16.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-16.jpg",
     tags: ["gaming", "mousepad", "mat", "desk", "accessories"]
   },
   {
@@ -169,7 +169,7 @@ const products = [
     description: "Full HD 1080p 60fps streaming webcam with adjustable built-in LED ring light and dual stereo mics",
     price: 2199,
     stock: 15,
-    image: "http://localhost:5000/generated_images/product-17.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-17.jpg",
     tags: ["gaming", "webcam", "streaming", "camera", "video", "electronics"]
   },
   {
@@ -179,7 +179,7 @@ const products = [
     description: "Heavy-duty gas spring single monitor desk mount arm with full 360 rotation and tilt",
     price: 1499,
     stock: 14,
-    image: "http://localhost:5000/generated_images/product-18.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-18.jpg",
     tags: ["gaming", "stand", "monitor", "arm", "desk", "mount"]
   },
   {
@@ -199,7 +199,7 @@ const products = [
     description: "4-port USB 3.0 powered gaming hub with flexible mouse cable bungee and RGB illumination",
     price: 899,
     stock: 28,
-    image: "http://localhost:5000/generated_images/product-20.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-20.jpg",
     tags: ["gaming", "hub", "usb", "rgb", "accessories", "bungee"]
   },
 
@@ -211,7 +211,7 @@ const products = [
     description: "Foldable aluminum alloy ergonomic laptop riser with silicone anti-slip pads for heat dissipation",
     price: 1299,
     stock: 30,
-    image: "http://localhost:5000/generated_images/product-21.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-21.jpg",
     tags: ["electronics", "laptop", "stand", "desk", "ergonomic", "study"]
   },
   {
@@ -261,7 +261,7 @@ const products = [
     description: "Water-resistant shock-absorbing padded 15.6-inch laptop sleeve case with front accessory pocket",
     price: 699,
     stock: 25,
-    image: "http://localhost:5000/generated_images/product-26.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-26.jpg",
     tags: ["electronics", "laptop", "sleeve", "bag", "cover", "case", "travel"]
   },
 
@@ -303,7 +303,7 @@ const products = [
     description: "Worldwide all-in-one international AC power plug adapter supporting US/UK/EU/AU sockets with dual USB",
     price: 699,
     stock: 40,
-    image: "http://localhost:5000/generated_images/product-30.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-30.jpg",
     tags: ["travel", "adapter", "plug", "electronics", "international", "power"]
   },
   {
@@ -313,7 +313,7 @@ const products = [
     description: "Contoured 100% pure memory foam ergonomic neck support travel pillow with breathable washable cover",
     price: 499,
     stock: 30,
-    image: "http://localhost:5000/generated_images/product-31.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-31.jpg",
     tags: ["travel", "pillow", "neck-pillow", "comfort", "sleep", "flight"]
   },
   {
@@ -345,7 +345,7 @@ const products = [
     description: "Comfortable heavyweight brushed fleece pullover hoodie with kangaroo pocket and adjustable drawstring",
     price: 1199,
     stock: 20,
-    image: "http://localhost:5000/generated_images/product-34.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-34.jpg",
     tags: ["clothing", "hoodie", "sweatshirt", "winter", "casual", "apparel", "college"]
   },
   {
@@ -375,7 +375,7 @@ const products = [
     description: "Lightweight quick-dry breathable activewear shorts with zippered security pockets and drawstring waist",
     price: 499,
     stock: 30,
-    image: "http://localhost:5000/generated_images/product-37.png",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-37.png",
     tags: ["clothing", "shorts", "sports", "fitness", "gym", "casual", "running"]
   },
 
@@ -397,7 +397,7 @@ const products = [
     description: "417-function natural textbook display 2-line scientific calculator for engineering & mathematics",
     price: 999,
     stock: 25,
-    image: "http://localhost:5000/generated_images/product-39.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-39.jpg",
     tags: ["college", "calculator", "study", "math", "engineering", "tools"]
   },
   {
@@ -449,7 +449,7 @@ const products = [
     description: "Ultra-absorbent lightweight antibacterial large bath towel (70x140cm) that dries 3x faster than cotton",
     price: 499,
     stock: 35,
-    image: "http://localhost:5000/generated_images/product-44.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-44.jpg",
     tags: ["personal", "towel", "bathroom", "hostel", "hygiene", "travel"]
   },
   {
@@ -459,7 +459,7 @@ const products = [
     description: "Compact waterproof zipper pouch for daily toiletries, toothbrush, shaving essentials, and skincare",
     price: 249,
     stock: 40,
-    image: "http://localhost:5000/generated_images/product-45.jpg",
+    image: "https://intentcart-fu0t.onrender.com/generated_images/product-45.jpg",
     tags: ["personal", "toiletry", "pouch", "bag", "hostel", "organizer"]
   },
 

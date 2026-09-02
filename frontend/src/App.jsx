@@ -36,7 +36,7 @@ function App() {
     setCart([]);
 
     try {
-      const response = await fetch("http://localhost:5000/api/plan", {
+      const response = await fetch("https://intentcart-fu0t.onrender.com/api/plan", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
