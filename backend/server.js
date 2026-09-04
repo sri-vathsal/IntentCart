@@ -16,6 +16,7 @@ app.use(cors());
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 app.use("/generated_images", express.static(path.join(__dirname, "public", "generated_images")));
+app.use("/product_images", express.static(path.join(__dirname, "public", "product_images")));
 
 /**
  * Resiliently extracts and parses JSON from AI output.

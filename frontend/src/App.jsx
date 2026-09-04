@@ -1,5 +1,11 @@
 import { useState, useEffect } from "react";
 import "./App.css";
+import catalogProducts from "./data/products";
+
+// Pre-indexed map of product ID to local static asset URL (/product_images/product-X.ext)
+const LOCAL_IMAGE_MAP = new Map(
+  (Array.isArray(catalogProducts) ? catalogProducts : []).map((p) => [p.id, p.image])
+);
 
 // SVG Fallback placeholder when product image fails or is absent
 const DEFAULT_PLACEHOLDER = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='100%25' height='100%25' fill='%23f3eef8'/%3E%3Cpath d='M150 75 a20 20 0 1 0 0.001 0 Z M120 145 l20-25 15 15 25-35 30 45 Z' fill='%23cbb3e6'/%3E%3Ctext x='50%25' y='175' dominant-baseline='middle' text-anchor='middle' fill='%238b76a5' font-family='sans-serif' font-size='13'%3ENo image available%3C/text%3E%3C/svg%3E";
@@ -48,6 +54,13 @@ function App() {
 
       if (!response.ok) {
         throw new Error(data.error || "Request failed");
+      }
+
+      if (data.plan && Array.isArray(data.plan.products)) {
+        data.plan.products = data.plan.products.map((product) => ({
+          ...product,
+          image: LOCAL_IMAGE_MAP.get(product.id) || product.image || DEFAULT_PLACEHOLDER,
+        }));
       }
 
       setPlan(data.plan);
@@ -268,7 +281,7 @@ function App() {
                       {tier}
                     </span>
                     <img
-                      src={product.image || DEFAULT_PLACEHOLDER}
+                      src={LOCAL_IMAGE_MAP.get(product.id) || product.image || DEFAULT_PLACEHOLDER}
                       alt={product.name}
                       className="product-image"
                       loading="lazy"
