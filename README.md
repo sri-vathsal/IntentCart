@@ -11,6 +11,31 @@ Instead of manually searching through multiple products, users can simply descri
 
 IntentCart understands the shopping goal, identifies the budget, filters relevant products, and generates a practical shopping plan.
 
+> 🚧 **Project Status: Work in Progress**
+>
+> IntentCart is currently under active development. The existing version demonstrates AI-powered shopping intent understanding and budget-aware product recommendations. Some features and improvements are still being developed, tested, and refined.
+
+---
+
+## 🌱 My First Project
+
+IntentCart is my **first-ever development project** and an important milestone in my journey as a developer.
+
+I built this project to explore how AI can solve everyday problems and make online shopping more convenient.
+
+While developing IntentCart, I gained practical experience with:
+
+- Building a full-stack web application.
+- Developing frontend interfaces using React.
+- Creating backend services using Node.js and Express.
+- Integrating AI APIs using Groq.
+- Working with product catalogs and recommendation logic.
+- Understanding budget-based product selection.
+- Deploying applications using Vercel and Render.
+- Debugging problems and improving application functionality.
+
+This project is still evolving, and I plan to keep improving it as I learn new technologies and development techniques.
+
 ---
 
 ## 🌟 Key Features
@@ -20,12 +45,14 @@ IntentCart understands the shopping goal, identifies the budget, filters relevan
 - 💰 Budget-aware product recommendations
 - 🧠 Product relevance filtering
 - 📊 Budget optimization
-- 🛒 Personalized shopping plans
+- 🛒 Shopping plan generation
 - 💵 Remaining budget calculation
 - 🎯 Goal-based product recommendations
-- 🖼️ 52 locally hosted product images for reliable loading
+- 🖼️ 52 locally hosted product images
 - 📱 Mobile-friendly interface
 - 🚫 Helpful feedback for unrecognized requests
+
+*Note: Features are being refined as development continues.*
 
 ---
 
@@ -69,13 +96,13 @@ The backend analyzes:
 - Product requirements
 - Relevant product categories
 
-The recommendation engine then:
+The recommendation engine is designed to:
 
-1. Filters irrelevant products.
-2. Prioritizes relevant products.
-3. Selects practical product combinations.
-4. Keeps recommendations within the user's budget.
-5. Calculates the remaining budget.
+1. Filter irrelevant products.
+2. Prioritize relevant products.
+3. Select practical product combinations.
+4. Keep recommendations within the user's budget.
+5. Calculate the remaining budget.
 
 ### Smart General Recommendations
 
@@ -83,7 +110,7 @@ For general requests such as:
 
 "I need some useful products."
 
-IntentCart prioritizes everyday essentials instead of recommending expensive or highly specialized products.
+IntentCart aims to prioritize everyday essentials instead of recommending expensive or highly specialized products.
 
 ---
 
@@ -103,7 +130,7 @@ IntentCart currently includes **52 products** across multiple categories.
 | 🍳 Kitchen Products | Kitchen essentials |
 | 🏋️ Fitness Products | Fitness equipment |
 
-All product images are stored as local static assets to provide reliable image loading across desktop and mobile devices.
+Product images are stored as local static assets to support reliable image loading.
 
 ---
 
@@ -141,7 +168,7 @@ Build me a gaming setup under ₹30,000.
 - 🎧 Gaming Headset
 - 🖥️ Mouse Pad
 
-IntentCart generates a product combination within the available budget and displays:
+The intended shopping plan displays:
 
 - Recommended products
 - Individual product prices
@@ -181,10 +208,6 @@ IntentCart generates a product combination within the available budget and displ
 **Frontend Application:**
 
 [🚀 Launch IntentCart](https://intent-cart-nine.vercel.app/)
-
-**Backend API:**
-
-[IntentCart Backend](YOUR_RENDER_BACKEND_URL_HERE)
 
 ---
 
@@ -279,6 +302,8 @@ Open the local URL displayed by Vite in your browser.
 ---
 
 ## 🔮 Future Improvements
+
+The following are planned improvements:
 
 - Larger product catalog
 - Real-time e-commerce product integration
