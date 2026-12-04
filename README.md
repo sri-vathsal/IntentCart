@@ -1,223 +1,312 @@
-AI-Powered Smart Shopping Planner:
-IntentCart is an AI-powered shopping assistant that helps users find useful and relevant products based on their shopping goals and available budget.
+# 🛒 IntentCart – AI-Powered Smart Shopping Planner
+
+### Tell us what you need. We'll plan what to buy.
+
+IntentCart is an AI-powered shopping assistant that helps users discover relevant products and create optimized shopping plans based on their goals and available budget.
+
 Instead of manually searching through multiple products, users can simply describe what they need in natural language.
 
+**Example:**  
+"Build me a gaming setup under ₹30,000."
 
+IntentCart understands the shopping goal, identifies the budget, filters relevant products, and generates a practical shopping plan.
 
-For example:
-Build me a gaming setup under ₹30,000
-IntentCart analyzes the request, understands the user's goal and budget, filters relevant products, and generates an optimized shopping plan.
-The objective of IntentCart is to help users make smarter shopping decisions based on their needs and budget.
-Users can describe what they want to buy in natural language, and the system analyzes their intent, identifies their requirements and budget, 
-filters relevant products, and generates an optimized shopping plan.
-IntentCart aims to reduce the time and confusion involved in searching for products while ensuring that recommended items are useful, relevant, and within the user's budget.
+---
 
+## 🌟 Key Features
 
-Features:
-🤖 AI-powered intent understanding
-💬 Natural language shopping requests
-💰 Budget-aware recommendations
-🧠 Product relevance filtering
-📊 Budget optimization
-🛒 Personalized shopping plans
-💵 Remaining budget calculation
-🎯 Product recommendations based on user goals
-🖼️ 52 locally hosted product images for reliable loading
-📱 Mobile-friendly interface
-🚫 Handles unrecognized requests with helpful feedback
+- 🤖 AI-powered shopping intent understanding
+- 💬 Natural-language shopping requests
+- 💰 Budget-aware product recommendations
+- 🧠 Product relevance filtering
+- 📊 Budget optimization
+- 🛒 Personalized shopping plans
+- 💵 Remaining budget calculation
+- 🎯 Goal-based product recommendations
+- 🖼️ 52 locally hosted product images for reliable loading
+- 📱 Mobile-friendly interface
+- 🚫 Helpful feedback for unrecognized requests
 
+---
 
+## 🚀 How IntentCart Works
 
-How IntentCart Works:
-User Request
-     ↓
-React Frontend
-     ↓
-Express Backend
-     ↓
-AI Intent Analysis
-     ↓
-Recommendation Engine
-     ↓
-Product Relevance Filtering
-     ↓
-Budget Optimization
-     ↓
-Optimized Shopping Plan
+```text
+       User Request
+            |
+            ▼
+      React Frontend
+            |
+            ▼
+     Express Backend
+            |
+            ▼
+     AI Intent Analysis
+            |
+            ▼
+   Recommendation Engine
+            |
+            ▼
+ Product Relevance Filtering
+            |
+            ▼
+    Budget Optimization
+            |
+            ▼
+   Optimized Shopping Plan
+```
 
+---
 
+## 🧠 AI & Recommendation System
 
-Example:
+IntentCart uses the Groq API to understand shopping requests and extract relevant information.
 
-User Input:
-I need a gaming setup under ₹30,000
+The backend analyzes:
 
-The system:
-Understands that the user's goal is a gaming setup.
-Extracts the budget of ₹30,000.
-Searches the product catalog.
-Filters relevant gaming products.
-Optimizes the product combination within the budget.
-Returns the recommended products and remaining budget.
-
-
-
-AI and Recommendation System:
-IntentCart uses AI to understand the user's shopping request.
-The backend analyzes information such as:
-Shopping goal
-Budget
-Product requirements
-Relevant categories
+- Shopping goals
+- Available budget
+- Product requirements
+- Relevant product categories
 
 The recommendation engine then:
-Filters irrelevant products.
-Prioritizes relevant products.
-Selects practical combinations.
-Ensures the total price stays within the user's budget.
-Calculates the remaining budget.
+
+1. Filters irrelevant products.
+2. Prioritizes relevant products.
+3. Selects practical product combinations.
+4. Keeps recommendations within the user's budget.
+5. Calculates the remaining budget.
+
+### Smart General Recommendations
 
 For general requests such as:
-I need some useful products
-IntentCart prioritizes everyday essentials instead of recommending expensive or specialized products.
 
+"I need some useful products."
 
-Technology Stack
-Frontend
-React
-Vite
-JavaScript
-CSS
-Backend
-Node.js
-Express.js
-AI
-Groq API for intent understanding and request analysis
-Deployment
-Frontend deployed using Vercel
-Backend deployed using Render
-Version Control
-Git
-GitHub
+IntentCart prioritizes everyday essentials instead of recommending expensive or highly specialized products.
 
+---
 
-Product Catalog:
-IntentCart currently contains 52 products across different categories.
-Examples include:
-🏠 Hostel Essentials
-🎮 Gaming Setup
-💻 Laptop Accessories
-✈️ Travel Essentials
-👕 College Clothing
-📚 Study Essentials
-🧴 Personal Care
-🍳 Kitchen Products
-🏋️ Fitness Products
+## 🛍️ Product Catalog
+
+IntentCart currently includes **52 products** across multiple categories.
+
+| Category | Examples |
+|---|---|
+| 🏠 Hostel Essentials | Hostel and room setup |
+| 🎮 Gaming Setup | Gaming accessories |
+| 💻 Laptop Accessories | Laptop-related products |
+| ✈️ Travel Essentials | Travel products |
+| 👕 College Clothing | Clothing and accessories |
+| 📚 Study Essentials | Study-related products |
+| 🧴 Personal Care | Personal care products |
+| 🍳 Kitchen Products | Kitchen essentials |
+| 🏋️ Fitness Products | Fitness equipment |
+
 All product images are stored as local static assets to provide reliable image loading across desktop and mobile devices.
 
+---
 
+## 💡 Example Shopping Requests
 
-Example Queries:
-Hostel room setup under 6000
-Build me a gaming setup under 30000
-College clothes under 5000
-I only have 1000 rupees
-I need some useful products
-Suggest travel essentials under 10000
+Try asking IntentCart:
 
+- Hostel room setup under ₹6,000
+- Build me a gaming setup under ₹30,000
+- College clothes under ₹5,000
+- I only have ₹1,000
+- I need some useful products
+- Suggest travel essentials under ₹10,000
 
-Live Demo:
-Backend API:
-IntentCart Backend
+---
 
-Add your Vercel frontend URL here:
-Frontend: YOUR_VERCEL_URL_HERE
+## 🎯 Example Shopping Plan
 
+**User Request:**
 
-Project Structure:
-IntentCart
+Build me a gaming setup under ₹30,000.
+
+**IntentCart understands:**
+
+- Goal: Gaming setup
+- Budget: ₹30,000
+- Category: Gaming products
+
+**Example Recommended Products:**
+
+- 🎮 Gaming Monitor
+- 🪑 Gaming Chair
+- ⌨️ Mechanical Keyboard
+- 🖱️ Gaming Mouse
+- 🎧 Gaming Headset
+- 🖥️ Mouse Pad
+
+IntentCart generates a product combination within the available budget and displays:
+
+- Recommended products
+- Individual product prices
+- Total planned amount
+- Remaining budget
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend
+- React
+- Vite
+- JavaScript
+- CSS
+
+### Backend
+- Node.js
+- Express.js
+
+### Artificial Intelligence
+- Groq API
+- AI-powered intent understanding and request analysis
+
+### Deployment
+- Vercel – Frontend hosting
+- Render – Backend hosting
+
+### Version Control
+- Git
+- GitHub
+
+---
+
+## 🌐 Live Demo
+
+**Frontend Application:**
+
+[🚀 Launch IntentCart](https://intent-cart-nine.vercel.app/)
+
+**Backend API:**
+
+[IntentCart Backend](YOUR_RENDER_BACKEND_URL_HERE)
+
+---
+
+## 📂 Project Structure
+
+```text
+IntentCart/
 │
-├── backend
+├── backend/
 │   ├── server.js
 │   ├── products.js
 │   ├── recommendationService.js
 │   ├── catalogService.js
 │   ├── package.json
-│   └── public
-│       └── product_images
+│   │
+│   └── public/
+│       └── product_images/
 │
-├── frontend
-│   ├── src
+├── frontend/
+│   ├── src/
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   ├── main.jsx
-│   │   └── data
+│   │   └── data/
 │   │       └── products.js
 │   │
-│   ├── public
-│   │   └── product_images
+│   ├── public/
+│   │   └── product_images/
 │   │
 │   └── package.json
 │
 └── README.md
+```
 
+---
 
-Running the Project Locally:
-1. Clone the Repository
+## ⚙️ Running the Project Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+- Groq API key
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/sri-vathsal/IntentCart.git
-2. Install Backend Dependencies
-cd backend
+```
+
+### 2. Install Backend Dependencies
+
+```bash
+cd IntentCart/backend
 npm install
-Create a .env file and add your Groq API key:
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file inside the backend directory:
+
+```env
 GROQ_API_KEY=your_api_key_here
-Start the backend:
+```
+
+Never upload your actual API key to GitHub.
+
+### 4. Start the Backend
+
+```bash
 node server.js
+```
+
+Backend runs at:
+
+```text
 http://localhost:5000
+```
 
+### 5. Start the Frontend
 
-Run the Frontend:
 Open another terminal:
-cd frontend
+
+```bash
+cd IntentCart/frontend
 npm install
 npm run dev
-The frontend will run on a local Vite URL.
-URL-https://intent-cart-nine.vercel.app/
+```
 
+Open the local URL displayed by Vite in your browser.
 
-Example Result:
-Query:
-Build me a gaming setup under ₹30,000
-IntentCart selects relevant gaming products and generates an optimized combination.
+---
 
-Example output:
-Budget: ₹30,000
+## 🔮 Future Improvements
 
-Recommended Products:
-✓ Gaming Monitor
-✓ Gaming Chair
-✓ Mechanical Keyboard
-✓ Gaming Mouse
-✓ Gaming Headset
-✓ Mouse Pad
+- Larger product catalog
+- Real-time e-commerce product integration
+- Product price comparison
+- Multiple shopping platform integrations
+- User accounts and saved shopping plans
+- Personalized recommendations
+- Product availability tracking
+- Advanced AI shopping assistant capabilities
 
-Total Planned Amount: Within Budget
+---
 
-Remaining Budget: Displayed to the User
+## 👨‍💻 Developer
 
+**Sri Vathsal**
 
-Future Improvements:
-Larger product catalog
-Real-time e-commerce product integration
-Product price comparison
-Multiple shopping platforms
-User accounts and saved shopping plans
-Personalized recommendations
-Product availability tracking
-Advanced AI shopping assistant features
+GitHub: [@sri-vathsal](https://github.com/sri-vathsal)
 
+---
 
-Project:
-IntentCart
-Goal → Intent → Smart Recommendations → Optimized Shopping Plan
+<div align="center">
 
+# 🛒 IntentCart
 
+### Goal → Intent → Smart Recommendations → Optimized Shopping Plan
+
+**Shop Smarter. Spend Better.**
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
